@@ -107,5 +107,5 @@ npm run dev
 
 ### 👥 الاعتمادات والتطوير
 
-- **التطوير:** **diBiTech®**
+- **التطوير:** **dbTI®**
 - **المطوران:** Rui Tobias Carvalho & Rodrigo Carvalho

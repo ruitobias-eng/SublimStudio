@@ -85,9 +85,9 @@ O sistema reúne, em um único ambiente web, edição 2D orientada a milímetros
 
 ### 👥 Créditos e Desenvolvimento
 
-- **Desenvolvimento:** **diBiTech®**
+- **Desenvolvimento:** **dbTI®**
 - **Desenvolvedores:** Rui Tobias Carvalho & Rodrigo Carvalho
 
 <p align="center">
-  Desenvolvido com dedicação pela <strong>diBiTech®</strong>
+  Desenvolvido com dedicação pela <strong>dbTI®</strong>
 </p>

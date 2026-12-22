@@ -107,5 +107,5 @@ npm run dev
 
 ### 👥 致谢与开发团队
 
-- **开发团队：** **diBiTech®**
+- **开发团队：** **dbTI®**
 - **开发者：** Rui Tobias Carvalho & Rodrigo Carvalho

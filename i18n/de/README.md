@@ -107,5 +107,5 @@ npm run dev
 
 ### 👥 Credits & Entwicklung
 
-- **Entwicklung:** **diBiTech®**
+- **Entwicklung:** **dbTI®**
 - **Entwickler:** Rui Tobias Carvalho & Rodrigo Carvalho

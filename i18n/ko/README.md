@@ -107,5 +107,5 @@ npm run dev
 
 ### 👥 크레딧 및 개발
 
-- **개발:** **diBiTech®**
+- **개발:** **dbTI®**
 - **개발자:** Rui Tobias Carvalho & Rodrigo Carvalho
